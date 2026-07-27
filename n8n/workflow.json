@@ -1,0 +1,34 @@
+{
+  "name": "Desafio-stalse",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "ticket-updated",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "15d560f7-b5c3-455a-9466-ef00103e55bd",
+      "name": "Webhook",
+      "webhookId": "80bf6675-09dc-463c-9517-165da63c829b"
+    }
+  ],
+  "pinData": {},
+  "connections": {},
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "7fd15666-55cf-4af4-8d2d-65313a8100c3",
+  "meta": {
+    "instanceId": "7631ec76c9cf9a1f456c6e96f6a55f95db0a059cd5f6837d503d45f5bac0fc36"
+  },
+  "id": "Y5gIrjFvB7hrv5Nl",
+  "tags": []
+}
